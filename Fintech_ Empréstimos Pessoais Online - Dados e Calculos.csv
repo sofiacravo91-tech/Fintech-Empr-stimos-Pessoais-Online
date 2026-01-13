@@ -1,0 +1,20 @@
+,M histórico,M -1
+Leads,"5000,0",5000
+Cliente aprovado,"1000,0",950
+Pagamento sem atraso,"850,0",760
+Lead → Cliente aprovado,"0,2",19%
+Taxa de clientes aprovados que pagam o empréstimo em dia (sem atraso),"0,9",80%
+Valor médio do empréstimo,"R$ 1.000,00","R$ 1.000,00"
+Valor total esperado em pagamentos no mês,"R$ 850.000,00","R$ 760.000,00"
+,,
+Calculos,,
+,,
+Média,"850,0",
+Variância,"127,5",
+Desvio Padrão,"11,3",
+Intervalo superior esperado 95%,"872,6",
+Intervalo inferior esperado 95%,"827,4",
+,,
+Z,"-8,0",
+Probabilidade acumulada,"0,0",
+Frequencia esperada,"0,0",
