@@ -1,0 +1,24 @@
+🔹 Cenário de Fintech: Empréstimos Pessoais Online
+
+Contexto:
+Você trabalha como Business/Data Analyst em uma fintech que oferece empréstimos pessoais online. O time de produto quer entender a performance da campanha de aquisição de novos clientes e o risco de inadimplência.
+
+1️⃣ Dados do cenário
+
+Total de leads no mês: 5.000
+
+Taxa de conversão Lead → Cliente aprovado: 20%
+
+Taxa de clientes aprovados que pagam o empréstimo em dia (sem atraso): 85%
+
+Valor médio do empréstimo: 1.000 €
+
+Valor total esperado em pagamentos no mês: 850 clientes × 1.000 € = 850.000 €
+
+Dados observados no último mês:
+
+Métrica	Observado
+Leads	5.000
+Clientes aprovados	950
+Clientes que pagaram em dia	760
+Pagamento total	760.000 €
